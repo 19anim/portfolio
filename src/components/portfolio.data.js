@@ -32,8 +32,8 @@ export const experience = [
     company: "Fujifilm Business Innovation Vietnam",
     role: "Senior Software Engineer",
     description:
-      "Key engineer on the Copy application for Fujifilm's enterprise MFP Panel UI, taking on the team's hardest cross-layer tickets. I build Panel UI features in JavaScript on embedded hardware over gRPC, extend C++ backend services when needed, and created the team's AI-agent tooling: an MCP server with built-in Copy domain knowledge, an automated PR reporting tool that cut reporting effort by ~90%, and a Bitbucket review-analysis browser extension.",
-    tools: ["JavaScript", "gRPC", "C++", "Node.js", "MCP", "Chrome Extension APIs", "Jira", "Bitbucket"],
+      "P5-rated key engineer on the Copy application for Fujifilm's enterprise MFP Panel UI. I take most of the team's hardest tickets, build Panel UI features in JavaScript over gRPC with C++ backend work when needed, review teammates' code, solutions and implementation docs, and run knowledge-sharing sessions. I also build the team's tooling: a Work Support desktop app that puts daily tasks, deadlines, PR status, agent-generated unit tests and printer ROM installs in one place; a one-click Japanese test-case translator for Confluence (~99% less effort); a PR analysis extension and an Excel reporting app (~90% less effort each); and an MCP server that gives AI agents Copy domain knowledge.",
+    tools: ["JavaScript", "gRPC", "C++", "Node.js", "MCP", "AI agents", "Browser extensions", "Jira", "Confluence", "Bitbucket"],
   },
   {
     period: "Apr 2022 - Jul 2025",

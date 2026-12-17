@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nguyen Phi Tuan An - Senior Software Engineer (React.js / Node.js)</title>
+    <meta name="author" content="Nguyen Phi Tuan An" />
+    <meta name="description" content="Resume of Nguyen Phi Tuan An, Senior Software Engineer (React.js / Node.js)" />
+    <style>
+      @page {
+        size: A4;
+        margin: 12mm 15mm 12mm;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body {
+        margin: 0;
+        font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+        font-size: 10pt;
+        line-height: 1.3;
+        color: #1d1d1f;
+      }
+      a {
+        color: #2f5fb3;
+        text-decoration: underline;
+      }
+      strong {
+        font-weight: 700;
+        color: #111;
+      }
+
+      /* Header */
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+        padding-bottom: 9px;
+        border-bottom: 2px solid #2f5fb3;
+      }
+      .header h1 {
+        margin: 0;
+        font-size: 25pt;
+        line-height: 1.05;
+        letter-spacing: 0.3px;
+        color: #1f2d4d;
+      }
+      .header .headline {
+        margin: 4px 0 6px;
+        font-size: 13pt;
+        font-weight: 700;
+        color: #2f5fb3;
+      }
+      .header .contact {
+        margin: 0;
+        color: #444;
+      }
+      .header img {
+        width: 30mm;
+        height: 36mm;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+
+      /* Sections */
+      section {
+        margin-top: 9px;
+      }
+      h2 {
+        margin: 0 0 6px;
+        padding-bottom: 2px;
+        font-size: 12pt;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+        color: #1f2d4d;
+        border-bottom: 1px solid #c9ced8;
+        break-after: avoid;
+      }
+      p {
+        margin: 0;
+      }
+      ul {
+        margin: 3px 0 0;
+        padding-left: 17px;
+      }
+      li {
+        margin-bottom: 1px;
+      }
+
+      /* Skills */
+      .skill {
+        margin-bottom: 1px;
+      }
+      .skill strong {
+        color: #1f2d4d;
+      }
+
+      /* Entries */
+      .entry {
+        margin-bottom: 6px;
+      }
+      .entry-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        break-after: avoid;
+      }
+      .entry-title {
+        font-weight: 700;
+        color: #1f2d4d;
+      }
+      .entry-title .org {
+        font-weight: 400;
+        font-style: italic;
+        color: #555;
+      }
+      .entry-date {
+        flex-shrink: 0;
+        font-weight: 700;
+        color: #555;
+      }
+      .entry-sub {
+        font-style: italic;
+        color: #555;
+        break-after: avoid;
+      }
+      .tech {
+        margin-top: 2px;
+        font-size: 9.4pt;
+        color: #555;
+      }
+      .tech strong {
+        color: #444;
+      }
+      li,
+      .skill,
+      .keep {
+        break-inside: avoid;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>NGUYEN PHI TUAN AN</h1>
+        <p class="headline">Senior Software Engineer (React.js / Node.js)</p>
+        <p class="contact">0927 183 879 &bull; <a href="mailto:nptatdt@gmail.com">nptatdt@gmail.com</a> &bull; Tan Phu District, Ho Chi Minh City</p>
+        <p class="contact">
+          <a href="https://www.linkedin.com/in/19anim/">linkedin.com/in/19anim</a> &bull;
+          <a href="https://github.com/19anim">github.com/19anim</a> &bull;
+          <a href="https://npta-portfolio.netlify.app/">npta-portfolio.netlify.app</a>
+        </p>
+      </div>
+      <img src="photo.jpg" alt="Photo of Nguyen Phi Tuan An" />
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Senior Software Engineer with 4+ years of JavaScript experience in enterprise environments. At Fujifilm, a
+        P5-rated key engineer on the Copy application for enterprise MFP Panel UI (JavaScript + gRPC, some C++), the
+        team's go-to reviewer for solutions, code and implementation documents, and the builder of its internal
+        tooling: desktop apps, browser extensions and an MCP server for AI coding agents. Previously 3+ years building
+        workflow-based enterprise applications at Bosch. Outside work, designs, builds and ships full-stack React /
+        Node.js / MongoDB products end-to-end, most notably FCO Hub.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Competencies</h2>
+      <div class="skill"><strong>Frontend:</strong> <span>React.js, Redux Toolkit, JavaScript (ES6+), TypeScript, TailwindCSS, responsive, data-intensive UI, drag-and-drop interactions</span></div>
+      <div class="skill"><strong>Backend:</strong> <span>Node.js, Express.js, REST API design, gRPC, Mongoose/MongoDB, service-layer architecture, C++ (working knowledge)</span></div>
+      <div class="skill"><strong>Architecture &amp; Design:</strong> <span>Full-stack system design, RESTful API architecture, MongoDB schema design, admin/permission systems, session authentication</span></div>
+      <div class="skill"><strong>AI &amp; Agent Tooling:</strong> <span>MCP (Model Context Protocol) server development, agent skills for unit-test generation, glossary-driven AI translation, Claude CLI, OpenAI Codex</span></div>
+      <div class="skill"><strong>Automation &amp; Data:</strong> <span>Browser extensions (Chrome Extension APIs), Windows desktop tools, Excel report generation, Playwright, Cheerio, cron scheduling, retry handling, deterministic data sync</span></div>
+      <div class="skill"><strong>Testing &amp; Quality:</strong> <span>Vitest, Node.js Test Runner, unit/integration testing, code review, solution and implementation-document review</span></div>
+      <div class="skill"><strong>Tools &amp; Platforms:</strong> <span>Git, GitHub, Bitbucket, Jira, Confluence, Postman, VS Code, Netlify, Render</span></div>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Senior Software Engineer <span class="org">| Fujifilm Business Innovation Vietnam</span></span>
+          <span class="entry-date">07/2025 &ndash; Present</span>
+        </div>
+        <p class="entry-sub">Copy application, enterprise MFP (Multi-Function Printer) Panel UI</p>
+        <ul>
+          <li>Key member of the <strong>Copy application</strong> team, taking most of the team's hardest tickets: cross-layer bugs, root-cause investigations and features spanning frontend and backend. Rated <strong>P5</strong> in performance review, above the P4 (100-point) full-performance level.</li>
+          <li>Build Panel UI features in <strong>JavaScript</strong> on embedded, resource-constrained hardware over <strong>gRPC</strong>, extend <strong>C++</strong> backend services when a feature needs it, and work with QA and embedded teams to ship stable hardware-integrated features.</li>
+          <li>Act as the team's technical reviewer: propose solutions for difficult cases and review teammates' code, solution designs and implementation documents. Lead <strong>knowledge-sharing sessions</strong> on new technologies and Copy domain knowledge.</li>
+          <li>Built <strong>Work Support</strong>, a Windows desktop app that brings daily team workflows into one place: a dashboard of tasks, deadlines and reports due that day, pull-request status tracking, unit-test generation by AI agents from a predefined skill set, and automated printer ROM installation. Engineers no longer juggle bookmarks and scattered links.</li>
+          <li>Built a browser extension that translates test cases into <strong>Japanese</strong> for implementation documents using a project glossary and AI, then writes the results back into Confluence in one click, <strong>cutting translation effort by ~99%</strong>.</li>
+          <li>Built a browser extension that analyzes the pull request open in the current tab, counting lines of code and breaking down changes file by file, <strong>cutting PR analysis effort by ~90%</strong>.</li>
+          <li>Built a Windows reporting app that turns an Excel list of Jira ticket IDs and PR links into a formatted Excel report with timestamped, tagged review comments, lines of code and missing-tag checks, <strong>cutting manager reporting effort by ~90%</strong>.</li>
+          <li>Built an <strong>MCP (Model Context Protocol) server</strong> that gives AI coding agents built-in knowledge of the Copy domain, so they start every task already grounded in it instead of being re-briefed.</li>
+        </ul>
+      </div>
+
+      <div class="entry keep">
+        <div class="entry-head">
+          <span class="entry-title">Frontend Developer <span class="org">| Bosch Global Software Technologies</span></span>
+          <span class="entry-date">04/2022 &ndash; 07/2025</span>
+        </div>
+        <ul>
+          <li>Developed and maintained workflow-based enterprise applications on an internal platform integrated with Jira, supporting multi-team production usage.</li>
+          <li>Worked directly with customers to gather requirements and translate business needs into tailored technical solutions.</li>
+          <li>Improved application stability, usability and maintainability across multiple concurrent projects.</li>
+          <li>Mentored interns on technical growth and real-world development practices; collaborated with international teams in Agile/Scrum delivery.</li>
+          <li>Recognized as <strong>Associate of the Month</strong> (Oct 2024) for ownership and customer collaboration.</li>
+        </ul>
+      </div>
+
+      <div class="entry keep">
+        <div class="entry-head">
+          <span class="entry-title">QA/QC Engineer <span class="org">| Netcompany</span></span>
+          <span class="entry-date">01/2021 &ndash; 03/2022</span>
+        </div>
+        <ul>
+          <li>Performed functional and regression testing for a UK-based audit platform (Sedex), keeping releases stable.</li>
+          <li>Reported and tracked defects; worked with developers and stakeholders to validate business requirements.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Flagship Project</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">FCO Hub <span class="org">| Full-Stack FC Online Companion Platform</span></span>
+          <span class="entry-date">06/2026 &ndash; Present</span>
+        </div>
+        <p class="entry-sub">
+          Full-Stack Engineer &amp; Sole Architect | 130+ commits, active development |
+          <a href="https://github.com/19anim/fco-hub">github.com/19anim/fco-hub</a> |
+          <a href="https://fcodaphim.netlify.app/">fcodaphim.netlify.app</a>
+        </p>
+        <p>A full-stack FC Online companion platform covering advanced player search, squad building, upgrade simulation, live team-color evaluation and monetized content, built and maintained solo end-to-end.</p>
+        <ul>
+          <li><strong>Frontend:</strong> React.js and TailwindCSS with reusable custom hooks (debounced search, SEO metadata, monetization feed), context-based auth state, ad-block-aware ad rendering that collapses unfilled slots, and a drag-and-drop squad builder with separate view-only and edit modes for shared squads.</li>
+          <li><strong>Backend:</strong> Node.js/Express REST API layered into routes, controllers, services and models across every domain, with a permission-based admin system, session authentication and audit logging for protected actions.</li>
+          <li><strong>Database:</strong> MongoDB/Mongoose schemas for player data, enrichment workflows, team-color rules, monetization content and analytics.</li>
+          <li><strong>Data pipeline:</strong> Automated data collection and enrichment with Playwright and Cheerio, with retry handling and deterministic synchronization to keep player data current without manual work.</li>
+          <li><strong>Testing &amp; deployment:</strong> Vitest and Node.js Test Runner across UI helpers, controllers, services, validation, search and sync pipelines; frontend on Netlify, backend on Render.</li>
+        </ul>
+        <p class="tech"><strong>Technologies:</strong> React.js, React Router, TailwindCSS, Axios, Node.js, Express.js, MongoDB, Mongoose, Playwright, Cheerio, Vitest, Node.js Test Runner</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Other Projects</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Play and Share <span class="org">| Full-Stack Social Travel Platform</span></span>
+          <span class="entry-date">04/2025 &ndash; 12/2025</span>
+        </div>
+        <p class="entry-sub">Solo Developer | <a href="https://playandshare.netlify.app/">playandshare.netlify.app</a></p>
+        <ul>
+          <li>Social travel platform for sharing destinations, building trip timelines, collaborative trip planning and splitting expenses with friends. React.js + Redux Toolkit + DnD-Kit drag-and-drop timelines; Node.js/Express REST API; MongoDB schemas for users, posts, timelines and expenses; Cloudinary media uploads.</li>
+          <li>Deployed on Netlify and Render, with a cron-based keep-alive job to avoid free-tier cold starts.</li>
+        </ul>
+        <p class="tech"><strong>Technologies:</strong> React.js, Redux Toolkit, TailwindCSS, Node.js, Express.js, MongoDB, Cloudinary, DnD-Kit, DaisyUI</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">JagerTheJagerShop <span class="org">| E-Commerce Platform</span></span>
+          <span class="entry-date">04/2024 &ndash; 07/2024</span>
+        </div>
+        <p class="entry-sub">Solo Developer | <a href="https://jagerthejagershop.netlify.app/">jagerthejagershop.netlify.app</a></p>
+        <ul>
+          <li>Full-stack store with product browsing, cart, ordering and checkout, plus an admin dashboard for products and orders. React.js + TailwindCSS frontend, Node.js/Express + MongoDB backend, deployed on Netlify and Render.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">B.S. Computer Science <span class="org">| Ton Duc Thang University / Lunghwa University</span></span>
+          <span class="entry-date">2015 &ndash; 2020</span>
+        </div>
+        <p class="entry-sub">Cross-border program &bull; GPA: A (88.7/100)</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Awards</h2>
+      <ul>
+        <li>OutSystems Associate Reactive Developer, low-code platform certification (12/2024)</li>
+        <li>Associate of the Month, Bosch (10/2024)</li>
+        <li>IELTS 6.0 (2017)</li>
+      </ul>
+    </section>
+  </body>
+</html>
