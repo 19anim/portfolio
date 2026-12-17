@@ -8,7 +8,7 @@
     <style>
       @page {
         size: A4;
-        margin: 12mm 15mm 12mm;
+        margin: 10mm 14mm 10mm;
       }
       * {
         box-sizing: border-box;
@@ -20,8 +20,8 @@
       body {
         margin: 0;
         font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
-        font-size: 10pt;
-        line-height: 1.3;
+        font-size: 9.8pt;
+        line-height: 1.27;
         color: #1d1d1f;
       }
       a {
@@ -60,8 +60,8 @@
         color: #444;
       }
       .header img {
-        width: 30mm;
-        height: 36mm;
+        width: 26mm;
+        height: 31mm;
         object-fit: cover;
         flex-shrink: 0;
       }
@@ -163,21 +163,20 @@
       <p>
         Senior Software Engineer with 4+ years of JavaScript experience in enterprise environments. At Fujifilm, a
         P5-rated key engineer on the Copy application for enterprise MFP Panel UI (JavaScript + gRPC, some C++), the
-        team's go-to reviewer for solutions, code and implementation documents, and the builder of its internal
-        tooling: desktop apps, browser extensions and an MCP server for AI coding agents. Previously 3+ years building
-        workflow-based enterprise applications at Bosch. Outside work, designs, builds and ships full-stack React /
-        Node.js / MongoDB products end-to-end, most notably FCO Hub.
+        team's go-to reviewer, and the builder of its internal tooling: Electron apps, browser extensions and an MCP
+        server for AI coding agents. Previously 3+ years building workflow-based enterprise applications at Bosch.
+        Outside work, designs and ships full-stack React / Node.js products solo, most notably AncestorsTree and FCO Hub.
       </p>
     </section>
 
     <section>
       <h2>Core Competencies</h2>
-      <div class="skill"><strong>Frontend:</strong> <span>React.js, Redux Toolkit, JavaScript (ES6+), TypeScript, TailwindCSS, responsive, data-intensive UI, drag-and-drop interactions</span></div>
-      <div class="skill"><strong>Backend:</strong> <span>Node.js, Express.js, REST API design, gRPC, Mongoose/MongoDB, service-layer architecture, C++ (working knowledge)</span></div>
+      <div class="skill"><strong>Frontend:</strong> <span>React.js, Redux Toolkit, JavaScript (ES6+), TypeScript, TailwindCSS, React Flow, Web Workers, PWA/offline, responsive, data-intensive UI, drag-and-drop interactions</span></div>
+      <div class="skill"><strong>Backend:</strong> <span>Node.js, Express.js, REST API design, Zod, OpenAPI, gRPC, Mongoose/MongoDB, service-layer architecture, C++ (working knowledge)</span></div>
       <div class="skill"><strong>Architecture &amp; Design:</strong> <span>Full-stack system design, RESTful API architecture, MongoDB schema design, admin/permission systems, session authentication</span></div>
       <div class="skill"><strong>AI &amp; Agent Tooling:</strong> <span>MCP (Model Context Protocol) server development, agent skills for unit-test generation, glossary-driven AI translation, Claude CLI, OpenAI Codex</span></div>
-      <div class="skill"><strong>Automation &amp; Data:</strong> <span>Browser extensions (Chrome Extension APIs), Windows desktop tools, Excel report generation, Playwright, Cheerio, cron scheduling, retry handling, deterministic data sync</span></div>
-      <div class="skill"><strong>Testing &amp; Quality:</strong> <span>Vitest, Node.js Test Runner, unit/integration testing, code review, solution and implementation-document review</span></div>
+      <div class="skill"><strong>Automation &amp; Data:</strong> <span>Browser extensions (Chrome Extension APIs), Electron desktop apps, Excel report generation, Playwright, Cheerio, cron scheduling, retry handling, deterministic data sync</span></div>
+      <div class="skill"><strong>Testing &amp; Quality:</strong> <span>Vitest, Playwright, Node.js Test Runner, unit/integration/e2e testing, code and solution review</span></div>
       <div class="skill"><strong>Tools &amp; Platforms:</strong> <span>Git, GitHub, Bitbucket, Jira, Confluence, Postman, VS Code, Netlify, Render</span></div>
     </section>
 
@@ -191,18 +190,18 @@
         </div>
         <p class="entry-sub">Copy application, enterprise MFP (Multi-Function Printer) Panel UI</p>
         <ul>
-          <li>Key member of the <strong>Copy application</strong> team, taking most of the team's hardest tickets: cross-layer bugs, root-cause investigations and features spanning frontend and backend. Rated <strong>P5</strong> in performance review, above the P4 (100-point) full-performance level.</li>
+          <li>Key member of the <strong>Copy application</strong> team, taking most of the team's hardest tickets: cross-layer bugs, root-cause investigations and features spanning frontend and backend. Rated <strong>P5</strong>, above the P4 (100-point) full-performance level.</li>
           <li>Build Panel UI features in <strong>JavaScript</strong> on embedded, resource-constrained hardware over <strong>gRPC</strong>, extend <strong>C++</strong> backend services when a feature needs it, and work with QA and embedded teams to ship stable hardware-integrated features.</li>
           <li>Act as the team's technical reviewer: propose solutions for difficult cases and review teammates' code, solution designs and implementation documents. Lead <strong>knowledge-sharing sessions</strong> on new technologies and Copy domain knowledge.</li>
-          <li>Built <strong>Work Support</strong>, a Windows desktop app that brings daily team workflows into one place: a dashboard of tasks, deadlines and reports due that day, pull-request status tracking, unit-test generation by AI agents from a predefined skill set, and automated printer ROM installation. Engineers no longer juggle bookmarks and scattered links.</li>
+          <li>Built <strong>Work Support</strong>, an <strong>Electron</strong> desktop app for Windows that brings daily team workflows into one place: a dashboard of tasks, deadlines and reports due that day, pull-request status tracking, unit-test generation by AI agents from a predefined skill set, and automated printer ROM installation, replacing scattered bookmarks and links.</li>
           <li>Built a browser extension that translates test cases into <strong>Japanese</strong> for implementation documents using a project glossary and AI, then writes the results back into Confluence in one click, <strong>cutting translation effort by ~99%</strong>.</li>
           <li>Built a browser extension that analyzes the pull request open in the current tab, counting lines of code and breaking down changes file by file, <strong>cutting PR analysis effort by ~90%</strong>.</li>
           <li>Built a Windows reporting app that turns an Excel list of Jira ticket IDs and PR links into a formatted Excel report with timestamped, tagged review comments, lines of code and missing-tag checks, <strong>cutting manager reporting effort by ~90%</strong>.</li>
-          <li>Built an <strong>MCP (Model Context Protocol) server</strong> that gives AI coding agents built-in knowledge of the Copy domain, so they start every task already grounded in it instead of being re-briefed.</li>
+          <li>Built an <strong>MCP (Model Context Protocol) server</strong> that gives AI coding agents built-in knowledge of the Copy domain, so they start every task already grounded in it.</li>
         </ul>
       </div>
 
-      <div class="entry keep">
+      <div class="entry">
         <div class="entry-head">
           <span class="entry-title">Frontend Developer <span class="org">| Bosch Global Software Technologies</span></span>
           <span class="entry-date">04/2022 &ndash; 07/2025</span>
@@ -211,7 +210,7 @@
           <li>Developed and maintained workflow-based enterprise applications on an internal platform integrated with Jira, supporting multi-team production usage.</li>
           <li>Worked directly with customers to gather requirements and translate business needs into tailored technical solutions.</li>
           <li>Improved application stability, usability and maintainability across multiple concurrent projects.</li>
-          <li>Mentored interns on technical growth and real-world development practices; collaborated with international teams in Agile/Scrum delivery.</li>
+          <li>Mentored interns on technical growth and real-world development practices; worked with international teams in Agile/Scrum.</li>
           <li>Recognized as <strong>Associate of the Month</strong> (Oct 2024) for ownership and customer collaboration.</li>
         </ul>
       </div>
@@ -229,7 +228,28 @@
     </section>
 
     <section>
-      <h2>Flagship Project</h2>
+      <h2>Flagship Projects</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">AncestorsTree <span class="org">| Collaborative Family-Tree (Gia Phả) PWA</span></span>
+          <span class="entry-date">11/2026 &ndash; Present</span>
+        </div>
+        <p class="entry-sub">
+          Full-Stack Engineer &amp; Sole Architect | 430+ commits, 20 ADRs |
+          <a href="https://github.com/19anim/ancestors-tree">github.com/19anim/ancestors-tree</a> |
+          <a href="https://ancestorstree.netlify.app/">ancestorstree.netlify.app</a>
+        </p>
+        <p>Collaborative genealogy platform for Vietnamese families: co-edit large trees on a scrapbook-style board, with death-anniversary reminders from the Vietnamese lunar calendar. Built solo end-to-end.</p>
+        <ul>
+          <li><strong>Performance:</strong> custom React Flow layout in a <strong>Web Worker</strong> with level-of-detail rendering; a 2,000-person tree now opens in <strong>0.8 s instead of 12.2 s</strong> and pans at <strong>59 fps instead of 0.6</strong> (4&times; CPU throttle, median of 3 runs).</li>
+          <li><strong>Collaboration:</strong> every edit is a logged operation, enabling optimistic updates, undo/redo, a full history timeline, reverting any past change and rebasing on version conflicts; role-based clans with invites.</li>
+          <li><strong>Domain logic:</strong> Vietnamese lunar calendar (Hồ Ngọc Đức algorithm) with leap-month and 30th-day anniversary rules; a relationship rule engine behind drag-and-drop relinking; accent-insensitive Vietnamese search.</li>
+          <li><strong>Backend:</strong> Express 5 + MongoDB with a Zod route registry that types every handler and generates OpenAPI docs; cookie sessions with Google sign-in; Cloudinary face-aware cropping; email and web-push reminders from an idempotent daily job triggered by a Cloudflare Worker.</li>
+          <li><strong>Product quality:</strong> installable PWA with read-only offline mode, WCAG AA light/dark themes, full keyboard navigation, Vietnamese/English i18n, production CSP verified in e2e.</li>
+          <li><strong>Engineering:</strong> pnpm monorepo sharing Zod schemas, the operation engine and lunar calendar between web and API; 273 Vitest unit/integration test files and 18 Playwright e2e specs in GitHub Actions CI.</li>
+        </ul>
+        <p class="tech"><strong>Technologies:</strong> React 19, TypeScript, Vite, TanStack Query, Zustand, React Flow, TailwindCSS, Radix UI, i18next, Workbox, Node.js, Express 5, MongoDB, Mongoose, Zod, OpenAPI, Cloudinary, Web Push, Cloudflare Workers, Vitest, Playwright, Netlify, Render</p>
+      </div>
       <div class="entry">
         <div class="entry-head">
           <span class="entry-title">FCO Hub <span class="org">| Full-Stack FC Online Companion Platform</span></span>
@@ -240,7 +260,7 @@
           <a href="https://github.com/19anim/fco-hub">github.com/19anim/fco-hub</a> |
           <a href="https://fcodaphim.netlify.app/">fcodaphim.netlify.app</a>
         </p>
-        <p>A full-stack FC Online companion platform covering advanced player search, squad building, upgrade simulation, live team-color evaluation and monetized content, built and maintained solo end-to-end.</p>
+        <p>FC Online companion platform for player search, squad building, upgrade simulation and live team-color evaluation, built solo end-to-end.</p>
         <ul>
           <li><strong>Frontend:</strong> React.js and TailwindCSS with reusable custom hooks (debounced search, SEO metadata, monetization feed), context-based auth state, ad-block-aware ad rendering that collapses unfilled slots, and a drag-and-drop squad builder with separate view-only and edit modes for shared squads.</li>
           <li><strong>Backend:</strong> Node.js/Express REST API layered into routes, controllers, services and models across every domain, with a permission-based admin system, session authentication and audit logging for protected actions.</li>
@@ -261,8 +281,7 @@
         </div>
         <p class="entry-sub">Solo Developer | <a href="https://playandshare.netlify.app/">playandshare.netlify.app</a></p>
         <ul>
-          <li>Social travel platform for sharing destinations, building trip timelines, collaborative trip planning and splitting expenses with friends. React.js + Redux Toolkit + DnD-Kit drag-and-drop timelines; Node.js/Express REST API; MongoDB schemas for users, posts, timelines and expenses; Cloudinary media uploads.</li>
-          <li>Deployed on Netlify and Render, with a cron-based keep-alive job to avoid free-tier cold starts.</li>
+          <li>Social travel platform for sharing destinations, drag-and-drop trip timelines, collaborative planning and expense splitting. React + Redux Toolkit + DnD-Kit frontend, Node.js/Express + MongoDB API, Cloudinary uploads; deployed on Netlify and Render with a cron keep-alive job to avoid cold starts.</li>
         </ul>
         <p class="tech"><strong>Technologies:</strong> React.js, Redux Toolkit, TailwindCSS, Node.js, Express.js, MongoDB, Cloudinary, DnD-Kit, DaisyUI</p>
       </div>
@@ -273,7 +292,7 @@
         </div>
         <p class="entry-sub">Solo Developer | <a href="https://jagerthejagershop.netlify.app/">jagerthejagershop.netlify.app</a></p>
         <ul>
-          <li>Full-stack store with product browsing, cart, ordering and checkout, plus an admin dashboard for products and orders. React.js + TailwindCSS frontend, Node.js/Express + MongoDB backend, deployed on Netlify and Render.</li>
+          <li>Full-stack store with cart, checkout and an admin dashboard; React + TailwindCSS, Node.js/Express + MongoDB.</li>
         </ul>
       </div>
     </section>
@@ -291,11 +310,7 @@
 
     <section>
       <h2>Certifications &amp; Awards</h2>
-      <ul>
-        <li>OutSystems Associate Reactive Developer, low-code platform certification (12/2024)</li>
-        <li>Associate of the Month, Bosch (10/2024)</li>
-        <li>IELTS 6.0 (2017)</li>
-      </ul>
+      <p>OutSystems Associate Reactive Developer (12/2024) &bull; Associate of the Month, Bosch (10/2024) &bull; IELTS 6.0 (2017)</p>
     </section>
   </body>
 </html>

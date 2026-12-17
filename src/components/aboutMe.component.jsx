@@ -21,7 +21,7 @@ const AboutMe = () => (
             I also review my teammates&apos; code and solutions, run knowledge-sharing sessions, and
             build the desktop apps, browser extensions and AI-agent tooling my team relies on. Outside work,
             I design, build and ship full-stack React / Node.js / MongoDB products on my own, most
-            notably FCO Hub. For freelance work, I can take an idea from a first conversation to a
+            notably AncestorsTree and FCO Hub. For freelance work, I can take an idea from a first conversation to a
             deployed website.
           </p>
         </Reveal>
