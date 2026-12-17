@@ -12,14 +12,16 @@ const AboutMe = () => (
         <SectionHeading number="01" eyebrow="ABOUT" title="An engineer who ships." />
         <Reveal className="about-copy" delay={0.08}>
           <p>
-            I started in software quality, moved into frontend development, and now work as a
-            software engineer. That path taught me to care equally about how a product feels and
-            how reliably it works.
+            I started in software quality at Netcompany, spent three years building workflow-based
+            enterprise apps at Bosch, and now work as a senior software engineer at Fujifilm on the
+            Copy application for enterprise printer panels. That path taught me to care equally
+            about how a product feels and how reliably it works.
           </p>
           <p>
-            I enjoy building polished interfaces, practical internal tools, and full-stack
-            products that solve clear problems. For freelance work, I can take an idea from a
-            first conversation to a deployed website.
+            I also build the AI-agent tooling and review automation my team relies on. Outside work,
+            I design, build and ship full-stack React / Node.js / MongoDB products on my own, most
+            notably FCO Hub. For freelance work, I can take an idea from a first conversation to a
+            deployed website.
           </p>
         </Reveal>
         <RevealGroup className="skills-list" stagger={0.035}>
@@ -34,7 +36,7 @@ const AboutMe = () => (
         <div className="portrait-label">PROFILE_001</div>
         <img src={MySelf} alt="Nguyen Phi Tuan An" />
         <div className="portrait-meta">
-          <span>SOFTWARE ENGINEER</span>
+          <span>SENIOR SOFTWARE ENGINEER</span>
           <span>AVAILABLE</span>
         </div>
       </Reveal>

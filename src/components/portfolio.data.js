@@ -11,15 +11,19 @@ export const navItems = [
 
 export const skills = [
   "React",
-  "JavaScript",
+  "Redux Toolkit",
+  "JavaScript (ES6+)",
+  "TypeScript",
   "Node.js",
   "Express",
   "MongoDB",
+  "gRPC",
   "Tailwind CSS",
   "REST APIs",
-  "Jasmine",
+  "MCP servers",
+  "Playwright",
+  "Vitest",
   "Git",
-  "Linux",
 ];
 
 export const experience = [
@@ -28,24 +32,24 @@ export const experience = [
     company: "Fujifilm Business Innovation Vietnam",
     role: "Senior Software Engineer",
     description:
-      "Developing Panel UI features for multifunction printers with cross-functional teams. I also build internal tools, including automated reports and browser extensions, to make recurring work faster and more consistent.",
-    tools: ["JavaScript", "Jasmine", "HTML & CSS", "Node.js", "Linux", "PlantUML"],
+      "Key engineer on the Copy application for Fujifilm's enterprise MFP Panel UI, taking on the team's hardest cross-layer tickets. I build Panel UI features in JavaScript on embedded hardware over gRPC, extend C++ backend services when needed, and created the team's AI-agent tooling: an MCP server with built-in Copy domain knowledge, an automated PR reporting tool that cut reporting effort by ~90%, and a Bitbucket review-analysis browser extension.",
+    tools: ["JavaScript", "gRPC", "C++", "Node.js", "MCP", "Chrome Extension APIs", "Jira", "Bitbucket"],
   },
   {
     period: "Apr 2022 - Jul 2025",
     company: "Bosch Global Software Technologies",
     role: "Frontend Developer",
     description:
-      'Built and maintained an internal e-form platform, translating customer requirements into practical features. Recognized as "Associate of the Month" in October 2024.',
-    tools: ["JavaScript", "HTML & CSS", "Customer collaboration"],
+      'Developed and maintained workflow-based enterprise applications on an internal platform integrated with Jira, used in production by multiple teams. Worked directly with customers to turn business needs into tailored solutions, mentored interns, and collaborated with international Agile teams. Recognized as "Associate of the Month" in October 2024.',
+    tools: ["JavaScript", "HTML & CSS", "Jira", "Agile/Scrum", "Customer collaboration"],
   },
   {
     period: "Jan 2021 - Mar 2022",
     company: "Netcompany",
     role: "QA/QC Engineer",
     description:
-      "Tested Sedex, a global responsible-sourcing platform. Reported defects, verified product quality, and built the testing foundation that still shapes how I develop software today.",
-    tools: ["Manual testing", "Postman", "Neo4j"],
+      "Performed functional and regression testing for Sedex, a UK-based audit platform, to keep releases stable. Reported and tracked defects and worked with developers and stakeholders to validate business requirements.",
+    tools: ["Functional testing", "Regression testing", "Postman"],
   },
 ];
 
@@ -56,7 +60,7 @@ export const projects = [
     type: "Full-stack FC Online companion platform",
     image: fcoHub,
     description:
-      "A full-stack FC Online companion platform with advanced player search, squad building, upgrade simulation, live team-color evaluation, automated data pipelines, and admin monetization tools.",
+      "My flagship project, designed and built solo end-to-end: advanced player search, a drag-and-drop squad builder, upgrade simulation, and live team-color evaluation. Backed by a layered Express API with a permission-based admin system and audit logging, plus an automated Playwright/Cheerio data pipeline that keeps player data in sync.",
     tools: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Playwright", "Cheerio", "Vitest"],
     href: "https://fcodaphim.netlify.app/",
   },
@@ -66,8 +70,8 @@ export const projects = [
     type: "Full-stack travel platform",
     image: playAndShare,
     description:
-      "A social travel app for sharing destinations, creating trip timelines, collaborative trip planning, and splitting expenses with friends.",
-    tools: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Cloudinary"],
+      "A social travel app for sharing destinations, building drag-and-drop trip timelines, collaborative trip planning, and splitting expenses with friends. Deployed on Netlify and Render with a cron keep-alive job to avoid cold starts.",
+    tools: ["React", "Redux Toolkit", "DnD-Kit", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Cloudinary"],
     href: "https://playandshare.netlify.app/",
   },
   {

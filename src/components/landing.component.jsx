@@ -43,7 +43,7 @@ const LandingPage = () => {
       <div className="hero-grid shell">
         <div className="hero-copy">
           <MotionBlock delay={0.04}>
-            <p className="eyebrow">FULL-STACK WEB DEVELOPER</p>
+            <p className="eyebrow">SENIOR SOFTWARE ENGINEER // REACT & NODE.JS</p>
           </MotionBlock>
           <MotionBlock delay={0.12}>
             <h1>
@@ -54,8 +54,9 @@ const LandingPage = () => {
           </MotionBlock>
           <MotionBlock delay={0.2}>
             <p className="hero-intro">
-              I&apos;m Nguyen Phi Tuan An, a software engineer based in Vietnam. I turn ideas into
-              reliable, user-friendly web experiences for teams and clients.
+              I&apos;m Nguyen Phi Tuan An, a senior software engineer in Ho Chi Minh City. I build
+              reliable React and Node.js products, from enterprise UIs to full-stack apps shipped
+              end-to-end.
             </p>
           </MotionBlock>
           <MotionBlock className="hero-actions" delay={0.28}>
@@ -85,10 +86,10 @@ const LandingPage = () => {
             <code>&nbsp;name: <em>&quot;Nguyen Phi Tuan An&quot;</em>,</code>
           </pre>
           <pre data-prefix="03">
-            <code>&nbsp;experience: <em>&quot;5+ years&quot;</em>,</code>
+            <code>&nbsp;experience: <em>&quot;4+ years&quot;</em>,</code>
           </pre>
           <pre data-prefix="04">
-            <code>&nbsp;focus: [<em>&quot;web apps&quot;</em>, <em>&quot;UI&quot;</em>, <em>&quot;automation&quot;</em>],</code>
+            <code>&nbsp;focus: [<em>&quot;React&quot;</em>, <em>&quot;Node.js&quot;</em>, <em>&quot;AI tooling&quot;</em>],</code>
           </pre>
           <pre data-prefix="05">
             <code>&nbsp;availableFor: [<em>&quot;roles&quot;</em>, <em>&quot;freelance&quot;</em>],</code>
